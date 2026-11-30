@@ -25,4 +25,4 @@ exports.handler = async (event, context) => {
 "can_offhire": false,
 "login_url": "https://example.nexusrental.co.uk/link",
 "open_booking_url": "https://example.nexusrental.co.uk/link"
-};
+});
