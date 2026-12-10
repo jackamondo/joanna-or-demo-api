@@ -31,13 +31,15 @@ exports.handler = async (event, context) => {
                 productName: "ProDec 11 Stainless Steel Scissors",
                 productId: 858383,
                 sku: "0406654608",
-                quantity: 1
+                quantity: 1,
+                price: "£6.99"
               },
               {
                 productName: "Blackrock Hi-Vis Bodywarmer - Yellow size M",
                 productId: 858236,
                 sku: "0406634348",
-                quantity: 1
+                quantity: 1,
+                price: "£19.99"
               }
             ]
           }
